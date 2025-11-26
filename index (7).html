@@ -1,0 +1,133 @@
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  /* Fuente y espaciado general */
+  body {
+    font-family: 'Inter', sans-serif;
+    padding: 0;
+    margin: 0;
+    background-color: #f7f7f7;
+  }
+  /* Estilo para que la tabla se vea bien en pantallas pequeñas */
+  .table-container {
+    overflow-x: auto;
+  }
+  .pro-cell {
+    background-color: #e6ffed; /* Verde claro */
+    transition: background-color 0.15s ease-in-out;
+  }
+  .con-cell {
+    background-color: #ffece6; /* Naranja claro */
+    transition: background-color 0.15s ease-in-out;
+  }
+  /* Efecto HOVER en las filas de contenido */
+  .data-row:hover .pro-cell {
+    background-color: #d1ffe1; /* Verde más claro al hacer hover */
+  }
+  .data-row:hover .con-cell {
+    background-color: #ffd9cc; /* Naranja más claro al hacer hover */
+  }
+  /* REGLA ELIMINADA: .data-row:hover .category-header ya no existe para evitar el cambio de color */
+
+  /* Estilo para la cabecera de la categoría (City/Countryside) */
+  .category-header {
+    background-color: #fcd34d; /* Amarillo/Amarillo oscuro similar a la imagen original */
+    border-right: 1px solid #d1d5db; /* Borde gris para la separación */
+  }
+</style>
+
+<div class="p-4 table-container">
+  <div class="max-w-4xl mx-auto shadow-xl rounded-lg overflow-hidden border border-gray-300">
+    <table class="w-full text-sm text-gray-800 border-collapse">
+      <thead class="text-xs text-white uppercase bg-gray-700">
+        <!-- Fila de encabezado principal: PROS, CONS -->
+        <tr>
+          <th scope="col" class="py-3 px-2 border-r border-gray-600 w-1/12" rowspan="2"></th>
+          <th scope="col" class="py-3 px-2 text-center border-r border-gray-600 w-1/3" colspan="2">Pros</th>
+          <th scope="col" class="py-3 px-2 text-center w-1/3" colspan="2">Cons</th>
+        </tr>
+        <!-- Fila de sub-encabezado: Inglés, Español -->
+        <tr class="bg-gray-600 text-white">
+          <th scope="col" class="py-2 px-2 border-r border-gray-500 font-medium w-1/6">English</th>
+          <th scope="col" class="py-2 px-2 border-r border-gray-500 font-medium w-1/6">Español</th>
+          <th scope="col" class="py-2 px-2 border-r border-gray-500 font-medium w-1/6">English</th>
+          <th scope="col" class="py-2 px-2 font-medium w-1/6">Español</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- SECCIÓN CAMPO (COUNTRYSIDE) -->
+        <tr class="data-row border-b border-gray-300">
+          <th scope="row" rowspan="6" class="category-header py-3 px-2 text-base font-semibold text-gray-900 border-r border-gray-300 align-top">
+            Countryside
+          </th>
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Quiet and peaceful</td>
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Silencioso y tranquilo</td>
+          <td class="con-cell py-2 px-2 border-r border-gray-300">Isolated</td>
+          <td class="con-cell py-2 px-2">Aislado, alejado</td>
+        </tr>
+        <tr class="data-row border-b border-gray-300">
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Breathe fresh air</td>
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Respirar aire fresco</td>
+          <td class="con-cell py-2 px-2 border-r border-gray-300">Lack of facilities/schools</td>
+          <td class="con-cell py-2 px-2">Carencia de servicios/escuelas</td>
+        </tr>
+        <tr class="data-row border-b border-gray-300">
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Possibility of garden</td>
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Posibilidad de jardín</td>
+          <td class="con-cell py-2 px-2 border-r border-gray-300">Less job opportunities</td>
+          <td class="con-cell py-2 px-2">Menos oportunidades de trabajo</td>
+        </tr>
+        <tr class="data-row border-b border-gray-300">
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Pleasant environment for children</td>
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Entorno agradable para niños</td>
+          <td class="con-cell py-2 px-2 border-r border-gray-300">Boring</td>
+          <td class="con-cell py-2 px-2">Aburrido</td>
+        </tr>
+        <tr class="data-row border-b border-gray-300">
+          <td class="pro-cell py-2 px-2 border-r border-gray-300"; rowspan="2">Relaxing atmosphere</td>
+          <td class="pro-cell py-2 px-2 border-r border-gray-300"; rowspan="2">Ambiente relajante</td>
+          <td class="con-cell py-2 px-2 border-r border-gray-300">Go everywhere by car</td>
+          <td class="con-cell py-2 px-2">Ir con coche a todos los sitios</td>
+        </tr>
+        <tr class="data-row border-b border-gray-300">
+          <td class="con-cell py-2 px-2 border-r border-gray-300">Pollution (from farms/cars)</td>
+          <td class="con-cell py-2 px-2">Contaminación</td>
+        </tr>
+
+
+        <!-- SECCIÓN CIUDAD (CITY) -->
+        <tr class="data-row border-b border-gray-300">
+          <th scope="row" rowspan="5" class="category-header py-3 px-2 text-base font-semibold text-gray-900 border-r border-gray-300 align-top">
+            City
+          </th>
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Job opportunities</td>
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Oportunidades de trabajo</td>
+          <td class="con-cell py-2 px-2 border-r border-gray-300">Noisy and crowded</td>
+          <td class="con-cell py-2 px-2">Ruidoso y lleno de gente</td>
+        </tr>
+        <tr class="data-row border-b border-gray-300">
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Full range of facilities</td>
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Amplio rango de servicios</td>
+          <td class="con-cell py-2 px-2 border-r border-gray-300">Faster pace of life</td>
+          <td class="con-cell py-2 px-2">Ritmo de vida más rápido</td>
+        </tr>
+        <tr class="data-row border-b border-gray-300">
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Lively atmosphere</td>
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Ambiente animado/vivo</td>
+          <td class="con-cell py-2 px-2 border-r border-gray-300">Stress</td>
+          <td class="con-cell py-2 px-2">Estrés</td>
+        </tr>
+        <tr class="data-row border-b border-gray-300">
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Wide variety of entertainment</td>
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Amplia variedad de entretenimiento</td>
+          <td class="con-cell py-2 px-2 border-r border-gray-300"; rowspan="2">Noisy neighbours</td>
+          <td class="con-cell py-2 px-2"; rowspan="2">Vecinos ruidosos</td>
+        </tr>
+        <tr class="data-row">
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Easy transportation</td>
+          <td class="pro-cell py-2 px-2 border-r border-gray-300">Fácil de moverte</td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+</div>
